@@ -1,9 +1,9 @@
 ### *OLÁ! ME CHAMO KAIO VITOR* 😁 
 ##
-Tenho 20 anos, sou técnico em Informática pelo IFRN, onde atualmente sou graduando em Sistemas para Internet. Um adimirador da área da tecnologia e da programação.
+Tenho 21 anos, sou técnico em Informática pelo IFRN, onde atualmente sou graduando em Sistemas para Internet. Um adimirador da área da tecnologia e da programação.
 ##
 - 🔭 Aprimorando meus conhecimentos em programação constantemente.
-- 📚 Atualmente estudando a linguagem C# e o framework Vuejs.
+- 📚 Atualmente estudando React e TypeScript
 - 📫 Entre em contato comigo por email em : kaiovitor13052005@gmail.com
 <br>
 <!--<div align="center">
